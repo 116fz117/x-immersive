@@ -1,0 +1,12 @@
+{
+  "name": "x-immersive",
+  "version": "5.9.2",
+  "private": true,
+  "description": "Regression tests for the X Immersive userscript",
+  "scripts": {
+    "test": "node --check x-immersive.user.js && node --test tests/regression.cjs tests/seek-regression.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
